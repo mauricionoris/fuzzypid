@@ -1,0 +1,6 @@
+sweep:
+  name: disturbance_sweep
+  disturbances:
+    - {type: none}
+    - {type: step, start_s: 5.0, magnitude: 4.0}
+    - {type: sine, amplitude: 3.0, frequency_hz: 0.15}

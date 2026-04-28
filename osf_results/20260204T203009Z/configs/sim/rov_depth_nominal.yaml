@@ -1,0 +1,9 @@
+sim:
+  dt: 0.02
+  episode_seconds: 20.0
+  ref_depth: 10.0
+  u_limit: 15.0
+model:
+  mass_scale: 1.0
+  damping_scale: 1.0
+  disturbance: none

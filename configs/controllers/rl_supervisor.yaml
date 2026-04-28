@@ -1,0 +1,42 @@
+controller:
+  type: rl_supervisor
+  name: pid_pso_rl
+  decision_period_s: 1.0
+  base:
+    gains_source: data/baselines/gains_pso.json
+    anti_windup:
+      integrator_limit: 10.0
+  menu:
+    - name: pso
+      gains_source: data/baselines/gains_pso.json
+    - name: gwo
+      gains_source: data/baselines/gains_gwo.json
+    - name: pso_plus10
+      base: pso
+      scale: 1.10
+    - name: pso_minus10
+      base: pso
+      scale: 0.90
+    - name: pso_N_plus20
+      base: pso
+      scale_N: 1.20
+  rl:
+    algo: qlearning
+    # Safety: keep Ki fixed to avoid integrator windup under ±15V saturation.
+    # Set safe_ki_mode: free if you want RL to explore Ki (not recommended).
+    safe_ki_mode: fixed
+    safe_ki_value: 0.0
+    lr: 0.15
+    gamma: 0.95
+    epsilon_start: 1.0
+    epsilon_end: 0.05
+    epsilon_decay_steps: 2000
+    bins:
+      abs_e: [0.10, 0.40]
+      abs_de: [0.05]
+    reward:
+      effort_weight: 0.02
+      sat_penalty: 5.0
+      # RL supervisor improvements for manuscript-ready experiments
+      switch_penalty: 0.05
+      min_dwell_windows: 2

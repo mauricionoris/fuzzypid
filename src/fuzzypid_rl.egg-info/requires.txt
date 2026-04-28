@@ -1,0 +1,9 @@
+numpy
+scipy
+matplotlib
+pyyaml
+tqdm
+pandas
+torch
+wandb
+pytest

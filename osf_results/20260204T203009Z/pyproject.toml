@@ -1,0 +1,20 @@
+[project]
+name = "fuzzypid-rl"
+version = "0.1.0"
+description = "FuzzyPID + Safe RL supervisor simulation with W&B logging"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy",
+  "scipy",
+  "matplotlib",
+  "pyyaml",
+  "tqdm",
+  "pandas",
+  "torch",
+  "wandb",
+  "pytest",
+]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]

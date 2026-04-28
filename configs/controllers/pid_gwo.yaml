@@ -1,0 +1,10 @@
+controller:
+  type: pid
+  name: pid_gwo
+  gains:
+    Kp: 3.6
+    Ki: 0.7
+    Kd: 2.2
+    N: 22.0
+  anti_windup:
+    integrator_limit: 10.0

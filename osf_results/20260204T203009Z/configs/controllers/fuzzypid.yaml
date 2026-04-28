@@ -1,0 +1,14 @@
+controller:
+  type: fuzzypid
+  name: fuzzypid
+  base_gains:
+    Kp: 4.0
+    Ki: 0.8
+    Kd: 2.5
+    N: 25.0
+  rules:
+    kp_boost_max: 0.30
+    ki_boost_max: 0.20
+    kd_boost_max: 0.25
+  anti_windup:
+    integrator_limit: 10.0

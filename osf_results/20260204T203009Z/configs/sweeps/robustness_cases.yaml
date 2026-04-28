@@ -1,0 +1,23 @@
+# Robustness cases aligned with the manuscript's mass/Zw perturbation study.
+# Use these with scripts/robustness_eval.py
+
+cases:
+  - name: nominal
+    mass_scale: 1.0
+    damping_scale: 1.0
+
+  - name: mass_plus_25pct
+    mass_scale: 1.25
+    damping_scale: 1.0
+
+  - name: mass_plus_50pct
+    mass_scale: 1.50
+    damping_scale: 1.0
+
+  - name: Zw_minus_10pct
+    mass_scale: 1.0
+    damping_scale: 0.90
+
+  - name: Zw_plus_10pct
+    mass_scale: 1.0
+    damping_scale: 1.10
