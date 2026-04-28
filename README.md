@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # fuzzypid-rl — OSF Reproducibility Artifact
 
 This repository is an OSF-ready, self-contained artifact accompanying the manuscript **"Robust Depth Control of Underwater Vehicles Using Fuzzy-PID and Metaheuristic Optimization"** (see `paper/paper_rodolfo.pdf`).
@@ -52,3 +53,6 @@ pytest -q
 
 ## Artifact integrity
 See `MANIFEST.sha256`.
+=======
+# fuzzypid
+>>>>>>> 0694983e5fb2219da26e5d603c15fa2fe8837d4e
